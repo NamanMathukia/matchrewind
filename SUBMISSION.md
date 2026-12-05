@@ -11,4 +11,4 @@ The app replays historical IPL deliveries from Cricsheet to simulate a live matc
 
 OpenAI Codex and ChatGPT were used for development assistance. MatchRewind AI is an independent recruitment project.
 
-**Public demo URL** — ``
+**Public demo URL** — `https://matchrewind.vercel.app/`
