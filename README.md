@@ -4,7 +4,7 @@
 
 Scoreboards tell cricket fans where the match stands. When work, class or travel interrupts a game, fans also need to know what changed, why it mattered and what to follow next. MatchRewind AI gives fans a catch-up for the exact deliveries they missed.
 
-**Public demo URL** — `<add URL after Vercel deployment>`
+**Public demo URL** — `https://matchrewind.vercel.app/`
 
 ## Try the replay
 
